@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Njangsa | Gastronomie Camerounaise</title>
+</head>
+
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <nav class="navbar">
+        <div class="logo">LE NJANGSA</div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#menu">Carte</a></li>
+            <li><a href="#histoire">Maison</a></li>
+            <li><a href="#reservation">Réservation</a></li>
+        </ul>
+    </nav>
+
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Gastronomie Camerounaise d'Exception</h1>
+            <p>Une réinterprétation raffinée des saveurs ancestrales dans un cadre d'exception.</p>
+            <a href="#reservation" class="btn">Réserver une Table</a>
+        </div>
+    </section>
+    <section id="menu" class="menu-section">
+        <h2 class="section-title reveal">La Carte Signature</h2>
+        <div class="menu-grid">
+            
+            <div class="menu-card reveal">
+                <div class="menu-header">
+                    <h3 class="menu-title">Ndolè</h3>
+                    <span class="menu-price">38 €</span>
+                </div>
+                <p class="menu-desc">Feuilles de Ndolè affinées, arachides de l'Ouest torréfiées, queues de homard saisies et huile d'avocat infusée.</p>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-header">
+                    <h3 class="menu-title">Poulet DG</h3>
+                    <span class="menu-price">2500 FCFA</span>
+                </div>
+                <p class="menu-desc">Poulet savoureux, bananes plantain dorées et légumes, généreusement mijotés dans une sauce parfumée</p>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-header">
+                    <h3 class="menu-title">Koki avec plantain cuit à la vapeur</h3>
+                    <span class="menu-price">1500 FCFA</span>
+                </div>
+                <p class="menu-desc">Délicieuse préparation de haricots blancs cuite à la vapeur, douce, fondante et subtilement parfumée</p>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-header">
+                    <h3 class="menu-title">Eru"</h3>
+                    <span class="menu-price">2000 FCFA</span>
+                </div>
+                <p class="menu-desc">Feuilles d’eru fondantes, mijotées avec viande et poisson fumé pour une expérience typiquement camerounaise.</p>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-header">
+                    <h3 class="menu-title">Poisson braisé</h3>
+                    <span class="menu-price">1500 FCAF</span>
+                </div>
+                <p class="menu-desc">Poulet mariné aux épices, braisé au feu de bois pour une chair tendre et un goût fumé irrésistible.</p>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-header">
+                    <h3 class="menu-title">Taro sauce jaune</h3>
+                    <span class="menu-price">1000 FCFA</span>
+                </div>
+                <p class="menu-desc">Taro fondant accompagné d’une onctueuse sauce jaune aux épices et aux saveurs authentiques de la cuisine camerounaise.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="histoire" class="about-section">
+        <div class="about-text reveal">
+            <h2 class="section-title">L'Art & La Tradition</h2>
+            <p>Le Njangsa célèbre l'héritage culinaire du Cameroun en élevant ses produits du terroir aux standards de la haute gastronomie internationale.</p>
+            <p>Nos chefs travaillent exclusivement avec des épices d'origine contrôlée, telles que le Poivre de Penja IGP, associées à des techniques de cuisson contemporaines pour révéler la puissance et la subtilité de nos traditions.</p>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Intérieur du restaurant" class="about-img reveal">
+        </div>
+    </section>
+    <section id="reservation" class="reservation-section">
+        <h2 class="section-title reveal">Réserver une Expérience</h2>
+        <form class="reveal" onsubmit="event.preventDefault(); alert('Votre demande de réservation a été prise en compte.');">
+            <div class="form-row">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Nom complet" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Adresse email" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <input type="date" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <select class="form-control" required>
+                        <option value="" disabled selected>Nombre de personnes</option>
+                        <option value="2">2 Personnes</option>
+                        <option value="4">4 Personnes</option>
+                        <option value="6">6+ Personnes</option>
+                    </select>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <button type="submit" class="btn">Confirmer la demande</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Le Njangsa — Haute Gastronomie Camerounaise. Tous droits réservés.</p>
+    </footer>
+    
+    <script src="js.js"></script>
+    
+</body>
+</html>
